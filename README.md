@@ -233,7 +233,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For questions and support:
 - Create an issue in the repository
-- Contact the development team
 - Check the documentation
 
 ---
